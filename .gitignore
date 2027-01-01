@@ -1,0 +1,16 @@
+.build/
+*.log
+.device
+xcuserdata/
+.DS_Store
+
+/Build/
+/DerivedData/
+/TestResults.json
+/Screenshots/
+*.xcresult/
+*.xcuserstate
+*.p12
+*.mobileprovision
+*.key
+.env*

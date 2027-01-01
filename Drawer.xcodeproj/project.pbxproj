@@ -1,0 +1,38 @@
+// !$*UTF8*$!
+{archiveVersion = 1; objectVersion = 77; objects = {
+000000000000000000000001 = {isa = PBXProject; buildConfigurationList = 00000000000000000000000A; mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000003; targets = (000000000000000000000014,00000000000000000000001E,000000000000000000000032,); developmentRegion = "zh-Hans"; knownRegions = ("zh-Hans",Base,en); compatibilityVersion = "Xcode 16.0"; };
+000000000000000000000002 = {isa = PBXGroup; children = (000000000000000000000015,00000000000000000000001F,000000000000000000000033,000000000000000000000003,); sourceTree = "<group>"; };
+000000000000000000000003 = {isa = PBXGroup; children = (000000000000000000000016,000000000000000000000020,000000000000000000000034,); sourceTree = "<group>"; name = Products; };
+00000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000000E,00000000000000000000000F,); defaultConfigurationName = Release; };
+00000000000000000000000E = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+00000000000000000000000F = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; CLANG_ENABLE_MODULES = YES; }; };
+000000000000000000000017 = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000018,000000000000000000000019,); defaultConfigurationName = Release; };
+000000000000000000000018 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.Drawer; INFOPLIST_KEY_CFBundleDisplayName = "小药屉"; INFOPLIST_KEY_NSCameraUsageDescription = "拍摄药盒或药单，在本机识别文字与条码"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; }; };
+000000000000000000000019 = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.Drawer; INFOPLIST_KEY_CFBundleDisplayName = "小药屉"; INFOPLIST_KEY_NSCameraUsageDescription = "拍摄药盒或药单，在本机识别文字与条码"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; }; };
+000000000000000000000014 = {isa = PBXNativeTarget; name = Drawer; productName = Drawer; productReference = 000000000000000000000016; productType = "com.apple.product-type.application"; buildConfigurationList = 000000000000000000000017; buildPhases = (00000000000000000000001A,00000000000000000000001B,00000000000000000000001C,); fileSystemSynchronizedGroups = (000000000000000000000015,); dependencies = (); };
+000000000000000000000015 = {isa = PBXFileSystemSynchronizedRootGroup; path = Drawer; sourceTree = "<group>"; };
+000000000000000000000016 = {isa = PBXFileReference; path = Drawer.app; sourceTree = BUILT_PRODUCTS_DIR; explicitFileType = wrapper.application; };
+00000000000000000000001A = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+00000000000000000000001B = {isa = PBXFrameworksBuildPhase; files = (); buildActionMask = 2147483647; };
+00000000000000000000001C = {isa = PBXResourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000021 = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000022,000000000000000000000023,); defaultConfigurationName = Release; };
+000000000000000000000022 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.Tests; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Drawer.app/Drawer"; BUNDLE_LOADER = "$(TEST_HOST)"; }; };
+000000000000000000000023 = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.Tests; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Drawer.app/Drawer"; BUNDLE_LOADER = "$(TEST_HOST)"; }; };
+00000000000000000000001E = {isa = PBXNativeTarget; name = Tests; productName = Tests; productReference = 000000000000000000000020; productType = "com.apple.product-type.bundle.unit-test"; buildConfigurationList = 000000000000000000000021; buildPhases = (000000000000000000000024,000000000000000000000025,000000000000000000000026,); fileSystemSynchronizedGroups = (00000000000000000000001F,); dependencies = (000000000000000000000028,); };
+00000000000000000000001F = {isa = PBXFileSystemSynchronizedRootGroup; path = Tests; sourceTree = "<group>"; };
+000000000000000000000020 = {isa = PBXFileReference; path = Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; explicitFileType = wrapper.cfbundle; };
+000000000000000000000024 = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000025 = {isa = PBXFrameworksBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000026 = {isa = PBXResourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000035 = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000036,000000000000000000000037,); defaultConfigurationName = Release; };
+000000000000000000000036 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.UITests; TEST_TARGET_NAME = Drawer; }; };
+000000000000000000000037 = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.xiaoyaoti.UITests; TEST_TARGET_NAME = Drawer; }; };
+000000000000000000000032 = {isa = PBXNativeTarget; name = UITests; productName = UITests; productReference = 000000000000000000000034; productType = "com.apple.product-type.bundle.ui-testing"; buildConfigurationList = 000000000000000000000035; buildPhases = (000000000000000000000038,000000000000000000000039,00000000000000000000003A,); fileSystemSynchronizedGroups = (000000000000000000000033,); dependencies = (000000000000000000000029,); };
+000000000000000000000033 = {isa = PBXFileSystemSynchronizedRootGroup; path = UITests; sourceTree = "<group>"; };
+000000000000000000000034 = {isa = PBXFileReference; path = UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; explicitFileType = wrapper.cfbundle; };
+000000000000000000000038 = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000039 = {isa = PBXFrameworksBuildPhase; files = (); buildActionMask = 2147483647; };
+00000000000000000000003A = {isa = PBXResourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+000000000000000000000029 = {isa = PBXTargetDependency; target = 000000000000000000000014; };
+000000000000000000000028 = {isa = PBXTargetDependency; target = 000000000000000000000014; };
+}; rootObject = 000000000000000000000001;}
